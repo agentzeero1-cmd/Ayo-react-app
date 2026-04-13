@@ -1,8 +1,9 @@
 function Hero() {
   return (
-    <section>
-      <h1>Welcome to My Website</h1>
-      <p>This is a simple React single page application</p>
+    <section className="hero">
+      <h1>Delicious food, delivered fast</h1>
+      <p>Browse our menu, pick your favorites, and enjoy hot meals at home.</p>
+      <a href="#menu" className="hero-button">View Menu</a>
     </section>
   );
 }
